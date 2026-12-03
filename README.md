@@ -1,6 +1,6 @@
 # python_client
 
-Version: 11.6.0
+Version: 11.6.1
 
 ## Table of Contents
 
